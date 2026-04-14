@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "0.1.4",
+  "installedAt": "2026-04-10T00:00:00.000Z",
+  "updatedAt": "2026-04-10T00:00:00.000Z",
+  "stack": "web/react",
+  "mode": "subagent",
+  "clients": [
+    "claude"
+  ],
+  "mcpServerUrl": "",
+  "docsBaseUrl": ""
+}
